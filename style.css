@@ -1,63 +1,136 @@
-body {
-  margin: 0;
-  font-family: Arial, sans-serif;
-  background: #fff;
+* {
+    font-family: Arial, Helvetica, sans-serif;
+    box-sizing: border-box;
 }
 
-.header {
-  width: 40%;
-  background-color: #991b1b; /* maroon */
-  color: #fff;
-  padding: 30px;
-  margin: 0 auto;
-  border-radius: 0;
-  position: relative;
-  overflow: hidden;
+.main-section {
+    width: 100%;
+    max-width: 1600px;
+    height: auto;
+    background-color: rgb(252, 253, 253);
 }
 
-/* White triangle at the bottom-right */
-.header::after {
-  content: "";
-  position: absolute;
-  bottom: 0;
-  right: 0;
-  width: 50px;   /* adjust size */
-  height: 60px;  /* adjust size */
-  background: #fff;
-  clip-path: polygon(100% 0, 0 100%, 100% 100%);
+
+.brand-logo {
+    margin-left: 30px;
 }
 
-.logo {
-  margin-bottom: 15px;
+.content-wrapper {
+    display: flex;
+    max-width: 1285px;
+    margin-left: 30px;
+    width: 100%;
+    background: #8B2D2D;
 }
 
-.logo img {
-  width: 60px;
-  height: auto;
-  transform: translate(20px , 10px);
+/* Left Section */
+.submission-info {
+    flex: 1;
+    padding: 100px;
+    justify-content: center;
+    margin-top: 90px;
 }
 
-.heading-top {
-  font-size: 50px;
-  font-weight: 800;
-  color: #fff; /* white */
-  margin-bottom: 5px;
+.submission-info h1 {
+    font-size: 60px;
+    color: rgb(245, 240, 240);
+    font-weight: bold;
+    margin-bottom: 4px;
 }
 
-.heading-bottom {
-  font-size: 25px;
-  font-weight: 800;
-  color: #000; /* black */
-  margin-bottom: 15px;
+.submission-info p {
+    font-size: 16px;
+    line-height: 1.6;
+    margin-bottom: 20px;
+    max-width: 450px;
 }
 
-.paragraph-top {
-  font-size: 14px;
-  line-height: 1.6;
-  margin-bottom: 10px;
+.submission-info p input[type="checkbox"] {
+    margin-left: 20%;
 }
 
-.paragraph-bottom {
-  font-size: 14px;
-  line-height: 1.6;
+.submission-info p strong {
+    font-size: 18px;
+}
+
+.submission-info p strong input[type="checkbox"] {
+    margin-left: 45%;
+}
+
+/* Right Section */
+.submission-form {
+    justify-items: center;
+    width: 50%;
+}
+
+form {
+    margin-top: 50px;
+    display: grid;
+}
+
+input[type="text"],
+input[type="email"],
+textarea {
+    padding: 12px;
+    width: 100%;
+    margin-bottom: 20px;
+    border: 2px solid #fff;
+    background: transparent;
+    color: #fff;
+    font-size: 16px;
+}
+
+input::placeholder,
+textarea::placeholder {
+    color: #ddd;
+}
+
+label {
+    font-weight: bolder;
+    margin-bottom: 8px;
+    font-size: 25px;
+    display: block;
+}
+
+.award-block {
+    margin-top: 10px;
+    color: white;
+}
+
+.award-block input[type="checkbox"] {
+    margin-right: 10px;
+   
+}
+.after-box {
+    margin-left: 50px; /* adjust spacing as you like */
+}
+
+.submission-form p {
+    color: white;
+    font-size: small;
+}
+
+textarea {
+    resize: none;
+    height: 100px;
+}
+
+.btn-submit {
+    background: #fff;
+    color: #8D8787;
+    width: 87%;
+    font-size: 25px;
+    padding: 14px;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.btn-submit:hover {
+    background: rgb(116, 105, 105);
+}
+
+.submission-form img {
+    float: inline-end;
+    
 }
