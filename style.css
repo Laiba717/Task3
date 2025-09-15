@@ -55,30 +55,67 @@
 .intro-panel p {
   font-size: 16px;
   line-height: 1.6;
-  margin-bottom: 20px;
+  margin-bottom: 16px;
   max-width: 450px;
   color: black;
   font-weight: 500;
+
+}
+.intro-panel p strong{
+  font-size: 22px;
+  line-height: 1.6;
+  margin-bottom: 20px;
+  max-width: 450px;
+  color: black;
+  font-weight: 700;
+
+
 }
 
-.intro-panel p button {
-  margin-left: 20%;
-  transform: scale(1);
-  width: 14px;
-  height: 14px;
+
+/* Default checkbox style */
+.inline-plus-box {
+  appearance: none;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  width: 16px;
+  height: 16px;
+  border: 2px solid #fff;
+  background: #fff;
+  cursor: pointer;
+  display: inline-block;
+  position: relative;
+  border-radius: 3px;
 }
 
-.intro-panel p strong {
-  font-size: 20px;
-  font-weight: 1000;
+.inline-plus-box::after {
+  content: "+";
+  position: absolute;
+  top: 48%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 14px;
+  font-weight: bold;
+  color: gray;
 }
 
-.intro-panel p strong button {
-  margin-left: 30%;
-  transform: scale(1);
-  width: 14px;
-  height: 14px;
+/* Custom for first checkbox */
+.box-left {
+  margin-left: 120px;
+  border-color:white;
 }
+
+/* Custom for second checkbox */
+.box-right {
+  margin-left: 180px;
+   border-color:white;
+   
+}
+
+
+
+
+
 
 /* Right Section */
 .form-panel {
@@ -117,32 +154,13 @@ label {
   color: black;
   font-weight: 900;
 }
-
-.award-entry {
-  margin-top: 10px;
-  color: white;
-}
-
-/* Checkboxes */
-.check-one,
-.check-two,
-.check-three,
-.check-four,
-.check-five {
-  margin-right: 10px;
-  transform: scale(1);
-  margin-bottom: 20px;
-}
-
-.check-one-alt,
-.check-two-alt,
-.check-three-alt,
-.check-four-alt,
-.check-five-alt {
-  float: right;
-  margin-right: 80px;
-  transform: scale(1.3);
-  transform: translate(-80px, 0px);
+label {
+  font-weight: bolder;
+  margin-bottom: 8px;
+  font-size: 25px;
+  display: block;
+  color: black;
+  font-weight: 900;
 }
 
 .form-panel p {
@@ -151,10 +169,101 @@ label {
   margin-bottom: 25px;
 }
 
-textarea {
-  resize: none;
-  height: 100px;
+.award-entry {
+  margin-top: 10px;
+  color: white;
 }
+
+.upper-div {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.left-div {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.right-div {
+  display: flex;
+  align-items: center;
+  transform: translate(-200px , 10px);
+  margin-bottom: 10px;
+}
+/* Left checkbox - ✔ tick */
+.tick-box {
+  appearance: none;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  width: 16px;
+  height: 16px;
+  border: 2px solid #fff;
+  background: transparent;
+  cursor: pointer;
+  display: inline-block;
+  position: relative;
+  border-radius: 3px;
+}
+
+.tick-box:checked::after {
+  content: "✔";
+  position: absolute;
+  top: 45%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 12px;
+  font-weight: bold;
+  color: #fff;
+}
+
+/* Right checkbox - white + always visible */
+.plus-box {
+  appearance: none;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  width: 16px;
+  height: 16px;
+  border: 2px solid #fff;
+  background: #fff; /* always white */
+  cursor: default; /* not clickable */
+  display: inline-block;
+  position: relative;
+  border-radius: 3px;
+}
+
+/* Show + sign by default */
+.plus-box::after {
+  content: "+";
+  position: absolute;
+  top: 48%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 14px;
+  font-weight: bold;
+  color: gray;
+}
+textarea {
+  width: 100%;         /* or your fixed width */
+  min-height: 100px;   /* adjust to your design */
+  max-height: 100px;   /* keeps height fixed */
+  resize: none;        /* disable drag resize */
+  padding: 10px;
+  font-size: 14px;
+  border: 2px solid white;
+  border-radius: 0;    /* 🔹 sharp edges, no curve */
+  box-sizing: border-box;
+}
+
+
+
+
+
+
+
+
 
 .submit-btn {
   background: white;
