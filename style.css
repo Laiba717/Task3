@@ -63,7 +63,7 @@
 }
 .intro-panel p strong{
   font-size: 22px;
-  line-height: 1.6;
+  line-height: 1.4;
   margin-bottom: 20px;
   max-width: 450px;
   color: black;
@@ -267,13 +267,14 @@ textarea {
 
 .submit-btn {
   background: white;
-  color: #8d8787;
+  color: black;
   width: 87%;
-  font-size: 25px;
+  font-size: 20px;
   padding: 14px;
   border: none;
   cursor: pointer;
-  font-weight: bold;
+  font-weight: 17px;
+  margin-bottom: 10px;
 }
 
 .submit-btn:hover {
