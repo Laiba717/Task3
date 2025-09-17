@@ -49,22 +49,24 @@
   color: rgb(245, 240, 240);
   font-weight: bolder;
   margin-bottom: 4px;
-  margin-top: 50px;
+  margin-top: 120px;
 }
 
 .intro-panel p {
   font-size: 16px;
   line-height: 1.6;
-  margin-bottom: 16px;
+  margin-bottom: 20px;
   max-width: 450px;
   color: black;
   font-weight: 500;
+  margin-top: 10px;
 
 }
-.intro-panel p strong{
+
+.intro-panel p strong {
   font-size: 22px;
   line-height: 1.4;
-  margin-bottom: 20px;
+
   max-width: 450px;
   color: black;
   font-weight: 700;
@@ -102,19 +104,28 @@
 /* Custom for first checkbox */
 .box-left {
   margin-left: 120px;
-  border-color:white;
+  border-color: white;
+
+
+}
+
+.check {
+  margin-top: -33px;
+  transform: translate(300px, 10px);
+}
+
+.check-down {
+  margin-top: -45px;
+  transform: translate(216px, 10px);
 }
 
 /* Custom for second checkbox */
 .box-right {
   margin-left: 180px;
-   border-color:white;
-   
+  border-color: white;
+  margin-top: 10px;
+
 }
-
-
-
-
 
 
 /* Right Section */
@@ -133,7 +144,7 @@ input[type="email"],
 textarea {
   padding: 12px;
   width: 100%;
-  margin-bottom: 20px;
+  margin-bottom: 17px;
   border: 2px solid #fff;
   background: transparent;
   color: #fff;
@@ -154,6 +165,7 @@ label {
   color: black;
   font-weight: 900;
 }
+
 label {
   font-weight: bolder;
   margin-bottom: 8px;
@@ -166,11 +178,11 @@ label {
 .form-panel p {
   color: white;
   font-size: small;
-  margin-bottom: 25px;
+  margin-bottom: 40px;
 }
 
 .award-entry {
-  margin-top: 10px;
+  margin-top: -15px;
   color: white;
 }
 
@@ -190,9 +202,10 @@ label {
 .right-div {
   display: flex;
   align-items: center;
-  transform: translate(-200px , 10px);
+  transform: translate(-200px, 10px);
   margin-bottom: 10px;
 }
+
 /* Left checkbox - ✔ tick */
 .tick-box {
   appearance: none;
@@ -227,8 +240,10 @@ label {
   width: 16px;
   height: 16px;
   border: 2px solid #fff;
-  background: #fff; /* always white */
-  cursor: default; /* not clickable */
+  background: #fff;
+  /* always white */
+  cursor: default;
+  /* not clickable */
   display: inline-block;
   position: relative;
   border-radius: 3px;
@@ -245,25 +260,18 @@ label {
   font-weight: bold;
   color: gray;
 }
+
 textarea {
-  width: 100%;         /* or your fixed width */
-  min-height: 100px;   /* adjust to your design */
-  max-height: 100px;   /* keeps height fixed */
-  resize: none;        /* disable drag resize */
+  width: 100%;
+  min-height: 80px;
+  max-height: 80px;
+  resize: none;
   padding: 10px;
   font-size: 14px;
   border: 2px solid white;
-  border-radius: 0;    /* 🔹 sharp edges, no curve */
+  border-radius: 0;
   box-sizing: border-box;
 }
-
-
-
-
-
-
-
-
 
 .submit-btn {
   background: white;
@@ -274,7 +282,7 @@ textarea {
   border: none;
   cursor: pointer;
   font-weight: 17px;
-  margin-bottom: 10px;
+  margin-bottom: 8px;
 }
 
 .submit-btn:hover {
